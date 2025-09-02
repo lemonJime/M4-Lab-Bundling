@@ -1,0 +1,71 @@
+// Variables
+$bg-color: #0a0a0a;
+$border-color: #D9D900;
+$title-color: #ffff52;
+$subtitle-color: #fdfeff;
+$shadow-glow: 0 0 10px, 0 0 20px, 0 0 40px;
+
+// Estilos globales
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: $bg-color;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+// Caja principal
+.container {
+  padding: 2rem 3rem;
+  border: 3px solid $border-color;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 25px #d9d9007a;
+  background: rgba(0, 0, 0, 0.85);
+  animation: pulseBorder 3s infinite alternate;
+}
+
+// Texto principal
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: $title-color;
+  text-shadow: $shadow-glow $title-color;
+  margin: 0 0 0.5rem 0;
+  animation: glow 2s infinite alternate;
+}
+
+// Subtítulo
+.subtitle {
+  font-size: 1.2rem;
+  color: $subtitle-color;
+  margin: 0;
+  opacity: 0.9;
+}
+
+// Animaciones
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px $title-color, 0 0 20px $title-color;
+  }
+
+  to {
+    text-shadow: 0 0 20px $title-color, 0 0 40px $title-color;
+  }
+}
+
+@keyframes pulseBorder {
+  from {
+    box-shadow: 0 0 15px #d9d900b8;
+  }
+
+  to {
+    box-shadow: 0 0 35px #ffff0e93;
+  }
+}
+
+img {
+  width: 200px;
+}
